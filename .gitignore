@@ -1,0 +1,8 @@
+target/
+*.log
+*.tmp
+.idea/
+*.iml
+*.class
+.settings/
+.vscode/
